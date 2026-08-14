@@ -1,0 +1,5 @@
+  cloudinary.config({ 
+        cloud_name: 'vlt8uvo0', 
+        api_key: '327611716982516', 
+        api_secret: '<your_api_secret>' // Click 'View API Keys' above to copy your API secret
+    });

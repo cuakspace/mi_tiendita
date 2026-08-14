@@ -1,11 +1,10 @@
 const express = require('express');
 const { getAllProducts, createProduct } = require('../../controllers/api/productos.controllers.js');
-const router = express.Router();    
+const router = express.Router();
 
-
-router.get("/productos", getAllProducts); 
-router.post("/productos", createProduct);
+router.get('/', getAllProducts);
+router.post('/', createProduct);
 
 module.exports = {
-     productsRoutes: router 
-    };
+    productsRoutes: router
+};

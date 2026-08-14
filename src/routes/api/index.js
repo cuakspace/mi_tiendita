@@ -1,9 +1,9 @@
 const express = require('express');
 const productsRoutes = require('./productos.routes.js');
-const router = express.Router();    
+const router = express.Router();
 
-router.use ('/productos', productsRoutes.productsRoutes);
+router.use('/productos', productsRoutes.productsRoutes);
 
 module.exports = {
-     apiRoutes: router 
-    };
+    apiRoutes: router
+};
